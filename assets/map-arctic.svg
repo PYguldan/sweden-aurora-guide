@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-label="基律纳、Jukkasjärvi、Abisko 放大示意图"><style>
+ text{font-family:-apple-system,"PingFang SC",sans-serif}
+ .maplabel{font-size:10.5px;fill:#5b7686;letter-spacing:.04em}
+ .maplabel.city{font-size:11.5px;font-weight:700;fill:#16303f}
+ .maplabel.mini{font-size:9.5px;fill:#7d94a3}
+ .maplabel.sea{fill:#a9c4d2;font-style:italic;letter-spacing:.22em;font-size:10px}
+ .halo{paint-order:stroke;stroke:#fdfefe;stroke-width:3.2px;stroke-linejoin:round}
+</style>
+          <defs>
+            <filter id="glow2" x="-80%" y="-80%" width="260%" height="260%">
+              <feGaussianBlur stdDeviation="5" result="b"/>
+              <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+
+          <rect x="0" y="0" width="520" height="300" fill="#f3f9fc" rx="10"/>
+
+          <!-- arctic circle -->
+          <line x1="18" y1="252" x2="502" y2="252" stroke="#8fb8cb" stroke-width="1.2" stroke-dasharray="7 5"/>
+          <text x="22" y="246" class="maplabel mini">北极圈 66°33′N</text>
+
+          <!-- context: Riksgränsen -->
+          <path d="M 126,74 L 64,112" stroke="#c3d5e0" stroke-width="1.5" stroke-dasharray="5 4"/>
+          <circle cx="58" cy="108" r="3.2" fill="#9fb8c6"/>
+          <text x="20" y="126" class="maplabel mini">Riksgränsen</text>
+
+          <!-- main roads -->
+          <path d="M 230,168 L 126,74" stroke="#2f8f6b" stroke-width="3" stroke-linecap="round"/>
+          <path d="M 230,168 L 322,168" stroke="#2f8f6b" stroke-width="3" stroke-linecap="round"/>
+          <path d="M 126,74 L 110,50" stroke="#a58cff" stroke-width="1.8" stroke-dasharray="4 3"/>
+
+          <!-- secondary: to Kebnekaise -->
+          <path d="M 230,168 L 178,184" stroke="#c3d5e0" stroke-width="1.6" stroke-dasharray="4 4"/>
+
+          <!-- distance callout -->
+          <line x1="306" y1="92" x2="182" y2="125" stroke="#2f8f6b" stroke-width=".9" stroke-dasharray="3 3"/>
+          <rect x="306" y="34" width="196" height="64" rx="10" fill="#ffffff" stroke="#cfe0e9"/>
+          <text x="320" y="56" class="maplabel city">基律纳 → Abisko</text>
+          <text x="320" y="73" class="maplabel mini">≈100 km</text>
+          <text x="320" y="88" class="maplabel mini">车 / 火车约 1 小时</text>
+
+          <!-- points -->
+          <g>
+            <circle cx="230" cy="168" r="14" fill="#2f8f6b" opacity=".16"/>
+            <circle cx="230" cy="168" r="7.5" fill="#2f8f6b" stroke="#fff" stroke-width="2"/>
+            <text x="243" y="146" class="maplabel city halo">基律纳 Kiruna</text>
+            <text x="243" y="159" class="maplabel mini halo">住 2 晚 · 机场</text>
+          </g>
+
+          <g>
+            <circle cx="322" cy="168" r="5.6" fill="#c0872b" stroke="#fff" stroke-width="1.8"/>
+            <text x="333" y="164" class="maplabel city halo">Jukkasjärvi</text>
+            <text x="333" y="176" class="maplabel mini halo">Icehotel 冰旅馆</text>
+            <text x="258" y="188" class="maplabel mini halo">17 km</text>
+          </g>
+
+          <g>
+            <circle cx="126" cy="74" r="14" fill="#6f5aa8" opacity=".18" filter="url(#glow2)"/>
+            <circle cx="126" cy="74" r="7.5" fill="#6f5aa8" stroke="#fff" stroke-width="2"/>
+            <text x="142" y="60" class="maplabel city halo">Abisko</text>
+            <text x="142" y="72" class="maplabel mini halo">国家公园 · 住 1 晚</text>
+          </g>
+
+          <g>
+            <path d="M110 50 l5.5 -9 l5.5 9 z" fill="#a58cff"/>
+            <text x="104" y="42" class="maplabel mini" text-anchor="end">Aurora Sky Station</text>
+            <text x="86" y="66" class="maplabel mini">缆车</text>
+          </g>
+
+          <g>
+            <path d="M166 180 l6.5 -10 l6.5 10 z" fill="#9fb8c6"/>
+            <text x="122" y="206" class="maplabel mini">Kebnekaise 2,116 m</text>
+          </g>
+
+          <!-- scale -->
+          <g transform="translate(392,272)" stroke="#7d94a3" stroke-width="1.3">
+            <line x1="0" y1="0" x2="48" y2="0"/>
+            <line x1="0" y1="-3" x2="0" y2="3"/>
+            <line x1="48" y1="-3" x2="48" y2="3"/>
+            <text x="0" y="14" class="maplabel mini" fill="#7d94a3">0</text>
+            <text x="26" y="14" class="maplabel mini" fill="#7d94a3">100 km</text>
+          </g>
+        </svg>
