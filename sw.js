@@ -1,14 +1,17 @@
 /* Service Worker · 离线缓存
    改内容后请把 VERSION 加一（例如 v1 -> v2），否则老访客会继续用缓存。 */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = 'se-aurora-' + VERSION;
 
 const ASSETS = [
   './',
   './index.html',
   './guide.html',
+  './hokkaido/',
+  './hokkaido/index.html',
   './404.html',
   './assets/manifest.webmanifest',
+  './assets/og-hokkaido.jpg',
   './assets/icon.svg',
   './assets/icon-180.png',
   './assets/icon-192.png',
