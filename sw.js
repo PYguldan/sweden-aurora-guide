@@ -1,6 +1,6 @@
 /* Service Worker · 离线缓存
    改内容后请把 VERSION 加一（例如 v1 -> v2），否则老访客会继续用缓存。 */
-const VERSION = 'v3';
+const VERSION = 'v4';
 const CACHE = 'se-aurora-' + VERSION;
 
 const ASSETS = [
