@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大阪 → 北海道 · 2027 机票 + 景点美食酒店地图</title>
+<meta name="description" content="2027.1.23–2.3 大阪进、北海道出：航班信息、大阪/关西与北海道候选景点、美食、酒店，以及两张可放大的示意地图。">
+<link rel="canonical" href="https://pyguldan.github.io/sweden-aurora-guide/kansai-hokkaido/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="大阪 → 北海道 · 2027 家庭旅行">
+<meta property="og:title" content="大阪 → 北海道 · 2027 机票 + 景点美食酒店地图">
+<meta property="og:description" content="三段机票、83 个候选景点/美食/酒店，以及两张可放大的关西与北海道示意地图。">
+<meta property="og:url" content="https://pyguldan.github.io/sweden-aurora-guide/kansai-hokkaido/">
+<meta property="og:image" content="https://pyguldan.github.io/sweden-aurora-guide/assets/og-kansai-hokkaido.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="大阪 → 北海道 · 2027 家庭旅行候选地图">
+<meta name="twitter:image" content="https://pyguldan.github.io/sweden-aurora-guide/assets/og-kansai-hokkaido.jpg">
+<style>
+  :root{
+    --ink:#102a3c; --ink-soft:#4c6577; --ink-faint:#7b93a3;
+    --bg:#eef6fb; --card:#fff; --line:#d8e7f0;
+    --navy:#0a2338; --navy-2:#12405f; --blue:#1b6d93;
+    --ice:#bfe6f8; --ice-2:#e6f5fc;
+    --orange:#e08a2e; --orange-2:#f6b95e;
+    --green:#2f8f6b; --red:#c05a52; --violet:#6f5aa8;
+    --radius:16px;
+    --shadow:0 1px 2px rgba(16,42,60,.04), 0 12px 32px rgba(16,42,60,.07);
+    --font:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--font);font-size:17px;line-height:1.7;color:var(--ink);
+    background:var(--bg);-webkit-font-smoothing:antialiased}
+  a{color:var(--blue);text-decoration:none}
+  a:hover{text-decoration:underline}
+  h1,h2,h3,h4{letter-spacing:-.01em;line-height:1.3}
+  p{margin:0 0 10px}
+  button{font-family:inherit}
+  [hidden]{display:none!important}
+  .skip-link{position:absolute;left:-9999px;top:0;background:#fff;color:var(--ink);padding:10px 16px;z-index:999}
+  .skip-link:focus{left:0}
+
+  /* topbar */
+  .topbar{position:sticky;top:0;z-index:70;background:rgba(255,255,255,.92);
+    backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line)}
+  .topbar-inner{max-width:1160px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;white-space:nowrap;font-size:14.5px;color:var(--ink)}
+  .brand:hover{text-decoration:none}
+  .brand .mark{width:32px;height:32px;border-radius:9px;flex:0 0 auto;color:#fff;display:grid;place-items:center;
+    font-size:13px;font-weight:800;background:linear-gradient(135deg,#0c2b45 0%,#1b6d93 60%,#e08a2e 100%)}
+  nav.mainnav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;min-width:0}
+  nav.mainnav::-webkit-scrollbar{display:none}
+  nav.mainnav a{padding:7px 10px;border-radius:999px;font-size:13.5px;color:var(--ink-soft);white-space:nowrap;transition:.18s}
+  nav.mainnav a:hover{background:#eef5f9;text-decoration:none;color:var(--blue)}
+  nav.mainnav a.active{background:var(--blue);color:#fff}
+
+  /* hero */
+  .hero{position:relative;overflow:hidden;color:#eaf6fb;padding:62px 22px 48px;
+    background:radial-gradient(900px 500px at 12% -20%,#14506f 0%,transparent 62%),
+      radial-gradient(700px 420px at 92% 8%,#1d5f7d 0%,transparent 58%),#071b2b}
+  .hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.14;
+    background-image:radial-gradient(#fff 1px,transparent 1.25px);background-size:26px 26px;
+    -webkit-mask-image:linear-gradient(#000 0%,transparent 88%);mask-image:linear-gradient(#000 0%,transparent 88%)}
+  .hero-inner{position:relative;z-index:2;max-width:1160px;margin:0 auto}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.12em;
+    color:#9fe4ff;border:1px solid rgba(159,228,255,.3);padding:6px 12px;border-radius:999px;margin-bottom:16px}
+  .hero h1{margin:0 0 12px;font-size:clamp(30px,4.8vw,50px);line-height:1.14;font-weight:800}
+  .hero h1 .grad{background:linear-gradient(100deg,#9fe4ff 0%,#fff 52%,#ffc978 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p.lead{max-width:52em;margin:0;color:#b8d2df;font-size:16px}
+  .statstrip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:26px}
+  .stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:11px 14px}
+  .stat b{display:block;font-size:20px;color:#fff;line-height:1.25}
+  .stat span{font-size:12px;color:#9fbccb}
+
+  /* layout */
+  main{max-width:1160px;margin:0 auto;padding:0 22px 70px}
+  section{padding-top:54px;scroll-margin-top:120px}
+  .sec-head{margin-bottom:20px}
+  .sec-head .num{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.16em;color:var(--blue);margin-bottom:7px}
+  .sec-head h2{margin:0 0 7px;font-size:clamp(23px,2.9vw,31px)}
+  .sec-head p{margin:0;color:var(--ink-soft);max-width:56em}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+  .callout{border-radius:14px;padding:13px 15px;border:1px solid;display:flex;gap:10px;align-items:flex-start;font-size:14px}
+  .callout p{margin:0}
+  .callout .ico{font-size:18px;line-height:1.5}
+  .callout.warn{background:#fdf6e9;border-color:#f0e0c2;color:#7c5712}
+  .callout.note{background:#f0f8f4;border-color:#cfe9dc;color:#1d5f47}
+
+  /* flights */
+  .flight-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .flight-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 17px;box-shadow:var(--shadow);
+    position:relative;overflow:hidden}
+  .flight-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--blue)}
+  .flight-card.f1::before{background:#c0392b}
+  .flight-card.f2::before{background:#e0a800}
+  .flight-card.f3::before{background:#b01c2e}
+  .flight-top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12.5px;color:var(--ink-soft)}
+  .flight-date{font-weight:800;color:var(--ink)}
+  .flight-airline{font-weight:700;color:var(--blue)}
+  .flight-route{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;margin:13px 0 10px}
+  .port b{display:block;font-size:24px;letter-spacing:.03em;line-height:1.15}
+  .port span{font-size:12px;color:var(--ink-faint)}
+  .port.right{text-align:right}
+  .flight-time{font-size:19px;font-weight:800;text-align:center;white-space:nowrap}
+  .flight-time small{display:block;font-size:11px;font-weight:600;color:var(--ink-faint);letter-spacing:.04em}
+  .flight-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:8px;border-top:1px dashed var(--line);padding-top:9px}
+  .flight-note{font-size:11.5px;color:var(--ink-faint);line-height:1.5}
+  .flight-price{font-size:21px;font-weight:800;color:var(--ink);white-space:nowrap}
+  .flight-price small{font-size:11px;font-weight:600;color:var(--ink-faint)}
+
+  .totalbar{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;
+    margin-top:14px;padding:14px 17px;border-radius:14px;background:linear-gradient(135deg,#0c2b45,#15506f);color:#eaf6fb}
+  .totalbar b{font-size:22px;color:#fff}
+  .totalbar span{font-size:13px;color:#b9d6e5}
+  .totalbar .right{text-align:right}
+  .window-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+  .window-card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:12px 15px;box-shadow:var(--shadow);font-size:13.5px}
+  .window-card b{display:block;font-size:14.5px;color:var(--ink);margin-bottom:2px}
+  .window-card span{color:var(--ink-soft)}
+
+  /* filterbar */
+  .filterbar{position:sticky;top:53px;z-index:60;display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+    background:rgba(238,246,251,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+    padding:9px 22px;margin:0 -22px}
+  .filter-label{font-size:12.5px;font-weight:800;color:var(--ink-faint);letter-spacing:.06em;margin-right:2px}
+  .filter-btn{border:1.5px solid #cfe0ea;background:#fff;color:#35566a;border-radius:99px;padding:6px 13px;
+    font-size:13.5px;font-weight:800;cursor:pointer;transition:.15s}
+  .filter-btn em{font-style:normal;font-size:11.5px;color:var(--ink-faint);font-weight:700;margin-left:3px}
+  .filter-btn:hover{border-color:#8fc3dd}
+  .filter-btn.active{background:var(--navy);border-color:var(--navy);color:#fff}
+  .filter-btn.active em{color:#bfe0ee}
+  .filter-hint{font-size:12px;color:var(--ink-faint);margin-left:auto}
+
+  /* map cards */
+  .map-card{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);
+    padding:18px 20px 20px;margin-bottom:20px;scroll-margin-top:110px}
+  .map-head{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+  .map-kicker{font-size:11.5px;font-weight:800;letter-spacing:.14em;color:var(--orange)}
+  .map-head h3{margin:2px 0 3px;font-size:21px}
+  .map-head p{margin:0;font-size:12.5px;color:var(--ink-faint)}
+  .zoom-row{display:flex;flex-wrap:wrap;gap:6px}
+  .zoom-btn{border:1.5px solid #cfe0ea;background:#f8fcfe;color:#35566a;border-radius:99px;padding:5px 11px;
+    font-size:12.5px;font-weight:800;cursor:pointer;transition:.15s}
+  .zoom-btn:hover{border-color:#8fc3dd}
+  .zoom-btn.active{background:var(--blue);border-color:var(--blue);color:#fff}
+  .map-body{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+  .map-wrap{position:relative;border:1px solid #cfe3ef;border-radius:14px;overflow:hidden;background:#dff2fb}
+  .map-svg{display:block;width:100%;height:auto;background:#dff2fb;touch-action:manipulation}
+  .map-svg .water{fill:#dff2fb}
+  .map-svg .land{fill:#f8fcff;stroke:#8fbcd4;stroke-width:1.4;stroke-linejoin:round}
+  .map-svg .land.island{stroke-width:1}
+  .map-svg .lake{fill:#cfeaf8;stroke:#8fbcd4;stroke-width:1}
+  .zoom-grid{display:none;pointer-events:none}
+  .map-svg.is-zoomed .zoom-grid{display:block}
+  .map-svg.is-zoomed .land{fill:#f5fafd}
+  .geo-label{font-size:12px;font-weight:800;fill:#5d8299;letter-spacing:.04em;text-anchor:middle;
+    paint-order:stroke;stroke:#f8fcff;stroke-width:3.5px}
+  .geo-label.sea{font-size:13px;font-style:italic;letter-spacing:.2em;fill:#8ab3c9;stroke:none;font-weight:700}
+  .geo-label.pref{font-size:11px;fill:#a9c2d2;font-weight:700;stroke:none}
+  .geo-label.lake{font-size:11px;fill:#5d9bc0}
+  .geo-label.place{font-size:11px;fill:#365d73}
+  .map-svg.is-zoomed .geo-label{display:none}
+  .pin{cursor:pointer}
+  .pin-halo{fill:rgba(255,255,255,.9)}
+  .pin-dot{stroke:#fff;stroke-width:2}
+  .pin-sight .pin-dot{fill:var(--blue)}
+  .pin-food .pin-dot{fill:var(--orange)}
+  .pin-hotel .pin-dot{fill:var(--green)}
+  .pin-transport .pin-dot{fill:var(--violet)}
+  .pin-num,.pin-icon{font-size:12px;font-weight:800;fill:#fff;pointer-events:none;user-select:none}
+  .pin:hover .pin-dot{stroke:#0a2338;stroke-width:2.6}
+  .pin.active .pin-halo{fill:#ffd18a}
+  .pin.active .pin-dot{stroke:#0a2338;stroke-width:3}
+  .cluster{cursor:pointer}
+  .cluster-halo{fill:rgba(10,35,56,.12)}
+  .cluster-dot{fill:var(--navy);stroke:#fff;stroke-width:2}
+  .cluster-count{font-size:15px;font-weight:800;fill:#fff;pointer-events:none}
+  .cluster-name{font-size:12px;font-weight:800;fill:#163a55;letter-spacing:.02em;
+    paint-order:stroke;stroke:#f8fcff;stroke-width:4px;pointer-events:none}
+  .cluster:hover .cluster-dot{fill:var(--blue)}
+  .map-badge{position:absolute;left:10px;bottom:8px;font-size:10.5px;color:#467089;background:rgba(255,255,255,.8);
+    border:1px solid rgba(143,188,212,.5);border-radius:99px;padding:2px 9px;pointer-events:none}
+  .map-side{display:grid;gap:12px}
+  .legend{background:#f8fcfe;border:1px solid var(--line);border-radius:13px;padding:11px 13px;font-size:12.5px;color:var(--ink-soft)}
+  .legend-title{font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--ink-faint);margin-bottom:6px}
+  .legend-row{display:flex;flex-wrap:wrap;gap:6px 12px}
+  .legend-row span{display:inline-flex;align-items:center;gap:5px}
+  .lg{width:10px;height:10px;border-radius:50%;display:inline-block}
+  .lg.sight{background:var(--blue)}.lg.food{background:var(--orange)}.lg.hotel{background:var(--green)}.lg.transport{background:var(--violet)}
+  .map-detail{background:#fff;border:1px dashed #cfe2ee;border-radius:13px;padding:13px 14px;min-height:120px;font-size:13.5px}
+  .detail-empty{color:var(--ink-faint);font-size:13px;line-height:1.7}
+  .detail-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:5px}
+  .detail-area{font-size:11.5px;color:var(--ink-faint)}
+  .map-detail h4{margin:0 0 5px;font-size:16.5px}
+  .map-detail p{margin:0 0 8px;color:var(--ink-soft);font-size:13px;line-height:1.65}
+  .detail-tip{font-size:12.5px;color:#7c5712;background:#fdf6e9;border:1px solid #f0e0c2;border-radius:9px;padding:7px 9px;margin-bottom:8px;line-height:1.55}
+  .detail-price{font-size:13px;font-weight:800;color:#1d5f47;margin-bottom:6px}
+  .detail-tags{display:flex;flex-wrap:wrap;gap:4px}
+  .detail-tags span{font-size:11px;background:#eef5f9;border:1px solid #dbe8f0;color:#33586b;border-radius:99px;padding:1px 7px}
+  .num-badge{display:inline-grid;place-items:center;width:27px;height:27px;border-radius:50%;font-size:12.5px;
+    font-weight:800;color:#fff;flex:0 0 auto;background:var(--blue)}
+  .num-badge.type-food{background:var(--orange)}
+  .num-badge.type-hotel{background:var(--green)}
+  .type-pill{font-size:11px;font-weight:800;border-radius:99px;padding:2px 8px;background:#eef5f9;color:#33586b}
+  .type-pill.type-sight{background:#e6f2f9;color:#1b6d93}
+  .type-pill.type-food{background:#fdf2e2;color:#a9651a}
+  .type-pill.type-hotel{background:#e8f5ef;color:#26735a}
+
+  /* list cards */
+  .place-section{padding-top:46px;scroll-margin-top:110px}
+  .list-group{margin-top:22px}
+  .list-group h3{display:flex;align-items:center;gap:8px;font-size:17px;margin:0 0 10px}
+  .list-group h3 .bar{width:5px;height:18px;border-radius:3px;background:var(--blue)}
+  .list-group[data-group="food"] h3 .bar{background:var(--orange)}
+  .list-group[data-group="hotel"] h3 .bar{background:var(--green)}
+  .card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .place-card{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;cursor:pointer;
+    transition:.16s;box-shadow:0 1px 2px rgba(16,42,60,.03);position:relative}
+  .place-card:hover{border-color:#9cc9df;transform:translateY(-1px);box-shadow:var(--shadow)}
+  .place-card.active{border-color:var(--orange);box-shadow:0 0 0 4px rgba(224,138,46,.12)}
+  .pc-top{display:flex;align-items:center;gap:7px;margin-bottom:6px}
+  .pc-area{font-size:11.5px;color:var(--ink-faint);margin-left:auto;text-align:right}
+  .place-card h4{margin:0 0 4px;font-size:15.5px;line-height:1.35}
+  .pc-desc{margin:0 0 6px;font-size:13px;color:var(--ink-soft);line-height:1.55}
+  .pc-tip{font-size:12px;color:#7c5712;background:#fdf8ee;border-radius:8px;padding:5px 8px;line-height:1.5;margin-bottom:7px}
+  .pc-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .pc-price{font-size:12.5px;font-weight:800;color:#1d5f47}
+  .map-link{border:1px solid #cfe0ea;background:#f8fcfe;color:var(--blue);border-radius:99px;padding:3px 9px;
+    font-size:11.5px;font-weight:800;cursor:pointer}
+  .map-link:hover{background:#eef8fd}
+  .pc-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px}
+  .pc-tags span{font-size:10.5px;background:#eef5f9;border:1px solid #dbe8f0;color:#33586b;border-radius:99px;padding:1px 6px}
+
+  .tip-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+  .tip-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 15px;box-shadow:var(--shadow);font-size:13.5px}
+  .tip-card b{display:block;font-size:14.5px;margin-bottom:3px}
+  .tip-card span{color:var(--ink-soft);line-height:1.65}
+  .sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:7px;font-size:13.5px}
+  .sources a{display:block;padding:7px 10px;border-radius:9px;background:#fff;border:1px solid var(--line)}
+  .sources a:hover{background:#f4fafd;text-decoration:none}
+
+  .footer{background:#081c2c;color:#9fb8c6;padding:38px 22px 30px;margin-top:50px}
+  .footer-inner{max-width:1160px;margin:0 auto}
+  .footer h3{color:#e8f2f7;font-size:15px;margin:0 0 6px}
+  .footer a{color:#7fd6f0}
+  .footer .fine{font-size:12px;color:#6f8b9b;margin-top:14px;border-top:1px solid #1b3444;padding-top:12px}
+
+  @media(max-width:980px){
+    .map-body{grid-template-columns:1fr}
+    .map-side{grid-template-columns:1fr 1fr;align-items:start}
+    .map-detail{min-height:0}
+  }
+  @media(max-width:760px){
+    body{font-size:16px}
+    .hero{padding:46px 18px 38px}
+    .flight-grid{grid-template-columns:1fr}
+    .window-grid{grid-template-columns:1fr}
+    .card-grid{grid-template-columns:1fr}
+    .map-side{grid-template-columns:1fr}
+    .filterbar{margin:0 -18px;padding:8px 18px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+    .filterbar::-webkit-scrollbar{display:none}
+    .filter-label{display:none}
+    .filter-btn{flex:0 0 auto}
+    .filter-hint{display:none}
+    main{padding:0 18px 60px}
+    .statstrip{grid-template-columns:repeat(2,1fr)}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+  }
+  @media print{
+    .topbar,.filterbar,.zoom-row,.map-side .legend{display:none!important}
+    body{background:#fff}
+    .map-card,.place-card,.flight-card{box-shadow:none;break-inside:avoid}
+    .map-body{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top"><span class="mark">北</span>大阪 → 北海道 · 2027</a>
+    <nav class="mainnav" id="nav">
+      <a href="#flights">航班</a>
+      <a href="#maps">地图</a>
+      <a href="#list-osaka">大阪候选</a>
+      <a href="#list-hokkaido">北海道候选</a>
+      <a href="#notes">贴士</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="hero-inner">
+    <span class="eyebrow">2027.1.23 – 2.3 · 4 人家庭 · 大阪进 / 北海道出</span>
+    <h1>大阪 4 晚 + 北海道 7 晚<br><span class="grad">机票、候选清单和两张地图</span></h1>
+    <p class="lead">
+      先在大阪停 4 晚，1/27 从神户机场飞新千岁，2/3 从新千岁经东京回上海。
+      下面把三张机票、值得去的景点、餐厅、酒店，以及它们在大阪/关西和北海道的大致位置放在一起，方便你们慢慢挑。
+    </p>
+    <div class="statstrip">
+      <div class="stat"><b>12 天 11 晚</b><span>大阪 4 晚 + 北海道 7 晚</span></div>
+      <div class="stat"><b>¥6,032 / 人</b><span>三段机票合计</span></div>
+      <div class="stat"><b>4 人</b><span>老爸 · 老妈 · 纯 · 强</span></div>
+      <div class="stat"><b>83 个候选</b><span>景点 29 · 美食 35 · 酒店 19</span></div>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+  <!-- 01 航班 -->
+  <section id="flights">
+    <div class="sec-head">
+      <span class="num">01 · 航班信息</span>
+      <h2>三段机票：浦东 → 关西，神户 → 新千岁，新千岁 → 浦东</h2>
+      <p>价格按你提供的信息：去程吉祥航空 ¥2,057、内陆天马航空 ¥435、回程日本航空 ¥3,540，合计 <b>¥6,032/人</b>；4 人合计 <b>¥24,128</b>。</p>
+    </div>
+
+    <div class="flight-grid">
+      <div class="flight-card f1">
+        <div class="flight-top"><span class="flight-date">1/23 周六</span><span class="flight-airline">吉祥航空</span></div>
+        <div class="flight-route">
+          <div class="port"><b>PVG</b><span>浦东 T1</span></div>
+          <div class="flight-time">17:40<small>→ 20:40</small></div>
+          <div class="port right"><b>KIX</b><span>关西 T1</span></div>
+        </div>
+        <div class="flight-foot">
+          <span class="flight-note">抵达后南海 Rapi:t 到难波约 40 分钟<br>酒店约 22:30 前到</span>
+          <span class="flight-price">¥2,057<small> /人</small></span>
+        </div>
+      </div>
+
+      <div class="flight-card f2">
+        <div class="flight-top"><span class="flight-date">1/27 周三</span><span class="flight-airline">天马航空 Skymark</span></div>
+        <div class="flight-route">
+          <div class="port"><b>UKB</b><span>神户 T1</span></div>
+          <div class="flight-time">17:25<small>→ 19:15</small></div>
+          <div class="port right"><b>CTS</b><span>新千岁 D</span></div>
+        </div>
+        <div class="flight-foot">
+          <span class="flight-note">注意：是<b>神户机场</b>，不是关西机场<br>建议 15:30 前到机场</span>
+          <span class="flight-price">¥435<small> /人</small></span>
+        </div>
+      </div>
+
+      <div class="flight-card f3">
+        <div class="flight-top"><span class="flight-date">2/3 周三</span><span class="flight-airline">日本航空 JAL</span></div>
+        <div class="flight-route">
+          <div class="port"><b>CTS</b><span>新千岁 D</span></div>
+          <div class="flight-time">12:55<small>→ 19:30 · 中转东京</small></div>
+          <div class="port right"><b>PVG</b><span>浦东 T1</span></div>
+        </div>
+        <div class="flight-foot">
+          <span class="flight-note">建议 9:30–10:00 到新千岁<br>札幌站 JR 快速约 37 分钟</span>
+          <span class="flight-price">¥3,540<small> /人</small></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="totalbar">
+      <div><b>机票合计 ¥6,032 / 人</b><br><span>4 人合计 ¥24,128 · 不含托运行李可能产生的费用</span></div>
+      <div class="right"><span>去程 2057 + 内陆 435 + 回程 3540</span><br><b>大阪 4 晚 · 北海道 7 晚</b></div>
+    </div>
+
+    <div class="callout warn" style="margin-top:12px">
+      <span class="ico">⚠️</span>
+      <p><b>1/27 是从神户机场（UKB）飞，不是关西机场（KIX）。</b>从难波出发：阪神/阪急到神户三宫约 30–40 分钟，再换 Port Liner 到神户机场约 18 分钟；带行李建议 14:00 左右从难波出发，15:30 前到机场。天马航空票价低，订票时确认含不含托运行李。</p>
+    </div>
+
+    <div class="window-grid">
+      <div class="window-card"><b>大阪可玩时间</b><span>1/24（日）、1/25（一）、1/26（二）三个完整白天；1/27 上午在市区，午后去神户机场。</span></div>
+      <div class="window-card"><b>北海道可玩时间</b><span>1/27 19:15 到新千岁；1/28–2/2 六个完整白天；2/3 中午航班，上午只够去机场。</span></div>
+      <div class="window-card"><b>1/27 晚到新千岁的提醒</b><span>如果当晚直接去登别，JR/巴士约 1.5–2 小时，到酒店约 21:00–21:30；带父母也可考虑第一晚住千岁或札幌，第二天再出发。</span></div>
+      <div class="window-card"><b>2/3 回程提醒</b><span>12:55 起飞，建议 9:30–10:00 到新千岁；札幌站 JR 快速约 37 分钟。当天不要排景点。</span></div>
+    </div>
+  </section>
+
+  <!-- filter -->
+  <div class="filterbar" id="filterbar">
+    <span class="filter-label">筛选</span>
+    <button class="filter-btn active" data-filter="all">全部<em id="cnt-all"></em></button>
+    <button class="filter-btn" data-filter="sight">景点<em id="cnt-sight"></em></button>
+    <button class="filter-btn" data-filter="food">美食<em id="cnt-food"></em></button>
+    <button class="filter-btn" data-filter="hotel">酒店<em id="cnt-hotel"></em></button>
+    <span class="filter-hint">筛选同时作用于地图和下方清单</span>
+  </div>
+
+  <!-- 02 地图 -->
+  <section id="maps">
+    <div class="sec-head">
+      <span class="num">02 · 两张示意地图</span>
+      <h2>先看位置，再决定住哪、去哪</h2>
+      <p>地图是依据经纬度绘制的示意图，不是精确比例，也不用于导航。点击编号看详情；点地图上的区域圆点或右上角按钮可以放大到难波、札幌、登别等区域。</p>
+    </div>
+
+    <!-- Osaka map -->
+    <article class="map-card" id="map-card-osaka">
+      <div class="map-head">
+        <div>
+          <span class="map-kicker">MAP 01 · 关西</span>
+          <h3 id="osaka-map-title">大阪・关西示意地图</h3>
+          <p>点击编号看详情；点「难波・道顿堀」放大看美食和酒店密集区。</p>
+        </div>
+        <div class="zoom-row" id="zoom-osaka">
+          <button class="zoom-btn active" data-map="osaka" data-zoom="full">全图</button>
+          <button class="zoom-btn" data-map="osaka" data-zoom="osaka-city">大阪市区</button>
+          <button class="zoom-btn" data-map="osaka" data-zoom="namba">难波・道顿堀</button>
+          <button class="zoom-btn" data-map="osaka" data-zoom="kyoto">京都</button>
+          <button class="zoom-btn" data-map="osaka" data-zoom="nara">奈良</button>
+        </div>
+      </div>
+      <div class="map-body">
+        <div class="map-wrap">
+          <svg id="map-osaka" class="map-svg" viewBox="0 0 820 820" role="img" aria-label="大阪关西示意地图"></svg>
+          <span class="map-badge">示意图 · 非精确比例</span>
+        </div>
+        <div class="map-side">
+          <div class="legend">
+            <div class="legend-title">图例</div>
+            <div class="legend-row">
+              <span><i class="lg sight"></i>景点</span>
+              <span><i class="lg food"></i>美食</span>
+              <span><i class="lg hotel"></i>酒店</span>
+              <span><i class="lg transport"></i>机场/交通</span>
+            </div>
+            <p style="margin:8px 0 0;font-size:11.5px;color:var(--ink-faint);line-height:1.55">圆点里的数字对应下方清单编号；点击圆点或下方卡片看详情。</p>
+          </div>
+          <div class="map-detail" id="detail-osaka">
+            <div class="detail-empty">点击地图上的编号，查看地点信息；或点右上角「难波・道顿堀」放大后查看。</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Hokkaido map -->
+    <article class="map-card" id="map-card-hokkaido">
+      <div class="map-head">
+        <div>
+          <span class="map-kicker">MAP 02 · 北海道</span>
+          <h3 id="hokkaido-map-title">北海道示意地图</h3>
+          <p>点上图中的区域圆点放大：札幌、登别、洞爷湖・留寿都、富良野・美瑛・旭川等。</p>
+        </div>
+        <div class="zoom-row" id="zoom-hokkaido">
+          <button class="zoom-btn active" data-map="hokkaido" data-zoom="full">全图</button>
+          <button class="zoom-btn" data-map="hokkaido" data-zoom="sapporo">札幌</button>
+          <button class="zoom-btn" data-map="hokkaido" data-zoom="noboribetsu">登别</button>
+          <button class="zoom-btn" data-map="hokkaido" data-zoom="toyako">洞爷湖・留寿都</button>
+          <button class="zoom-btn" data-map="hokkaido" data-zoom="furano">富良野・美瑛・旭川</button>
+          <button class="zoom-btn" data-map="hokkaido" data-zoom="otaru">小樽</button>
+          <button class="zoom-btn" data-map="hokkaido" data-zoom="jozankei">定山溪・支笏湖</button>
+          <button class="zoom-btn" data-map="hokkaido" data-zoom="sounkyo">层云峡</button>
+        </div>
+      </div>
+      <div class="map-body">
+        <div class="map-wrap">
+          <svg id="map-hokkaido" class="map-svg" viewBox="0 0 880 840" role="img" aria-label="北海道示意地图"></svg>
+          <span class="map-badge">示意图 · 非精确比例</span>
+        </div>
+        <div class="map-side">
+          <div class="legend">
+            <div class="legend-title">图例</div>
+            <div class="legend-row">
+              <span><i class="lg sight"></i>景点</span>
+              <span><i class="lg food"></i>美食</span>
+              <span><i class="lg hotel"></i>酒店</span>
+              <span><i class="lg transport"></i>机场</span>
+            </div>
+            <p style="margin:8px 0 0;font-size:11.5px;color:var(--ink-faint);line-height:1.55">全图显示区域圆点；点圆点或右上角按钮放大，再点编号看详情。</p>
+          </div>
+          <div class="map-detail" id="detail-hokkaido">
+            <div class="detail-empty">点击地图上的区域圆点（札幌、登别、洞爷湖等）放大，再点编号查看地点；也可以直接点下方卡片。</div>
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- 03 大阪清单 -->
+  <section id="list-osaka" class="place-section">
+    <div class="sec-head">
+      <span class="num">03 · 大阪 / 关西候选</span>
+      <h2>大阪 4 晚：可以选什么</h2>
+      <p>1/24–1/26 有三个完整白天，1/27 上午还可以在市区或神户转一下。建议从下面挑 4–6 个景点、3–4 家餐厅、1 家酒店。</p>
+    </div>
+    <div class="list-group" data-group="sight">
+      <h3><span class="bar"></span>景点与体验</h3>
+      <div class="card-grid" id="grid-osaka-sight"></div>
+    </div>
+    <div class="list-group" data-group="food">
+      <h3><span class="bar"></span>美食</h3>
+      <div class="card-grid" id="grid-osaka-food"></div>
+    </div>
+    <div class="list-group" data-group="hotel">
+      <h3><span class="bar"></span>酒店</h3>
+      <div class="card-grid" id="grid-osaka-hotel"></div>
+    </div>
+  </section>
+
+  <!-- 04 北海道清单 -->
+  <section id="list-hokkaido" class="place-section">
+    <div class="sec-head">
+      <span class="num">04 · 北海道候选</span>
+      <h2>北海道 7 晚：可以选什么</h2>
+      <p>1/27 晚到，1/28–2/2 有六个完整白天。建议先定 2–3 个住宿基地（登别 / 留寿都 / 富良野 / 札幌），每个基地挑 1 家酒店、2–3 个景点、1–2 家餐厅。</p>
+    </div>
+    <div class="list-group" data-group="sight">
+      <h3><span class="bar"></span>景点与体验</h3>
+      <div class="card-grid" id="grid-hokkaido-sight"></div>
+    </div>
+    <div class="list-group" data-group="food">
+      <h3><span class="bar"></span>美食</h3>
+      <div class="card-grid" id="grid-hokkaido-food"></div>
+    </div>
+    <div class="list-group" data-group="hotel">
+      <h3><span class="bar"></span>酒店</h3>
+      <div class="card-grid" id="grid-hokkaido-hotel"></div>
+    </div>
+  </section>
+
+  <!-- 05 贴士 -->
+  <section id="notes">
+    <div class="sec-head">
+      <span class="num">05 · 选点贴士</span>
+      <h2>带父母挑点，先看“走多少路”和“要不要预约”</h2>
+    </div>
+    <div class="tip-grid">
+      <div class="tip-card"><b>大阪住哪里</b><span>带父母首选难波（Swissotel Nankai，机场直达、步行道顿堀）；想安静选帝国饭店；想景观选天王寺 Marriott。</span></div>
+      <div class="tip-card"><b>京都 vs 奈良</b><span>父母体力一般更推荐奈良：东大寺 + 奈良公园基本平地。京都经典但坡多、人多，建议打车或包车。</span></div>
+      <div class="tip-card"><b>北海道 7 晚组合</b><span>比较稳的组合：登别 2 晚 + 留寿都 2 晚 + 札幌 3 晚；如果一定要看雪景，富良野 2 晚 + 札幌 2 晚，但会更赶。</span></div>
+      <div class="tip-card"><b>大餐提前订</b><span>蟹道乐、花外楼、浜藤、蟹御殿、くまげら、札幌啤酒园、政寿司等热门店，建议提前 1–2 周预约。</span></div>
+      <div class="tip-card"><b>1/27 行李</b><span>大阪买的伴手礼会一路带到北海道；大件购物尽量留到札幌或机场，或确认内陆航班托运行李额度。</span></div>
+      <div class="tip-card"><b>穿衣分两套</b><span>大阪 1 月约 3–10℃、基本无雪；北海道 -5 到 -15℃。大阪不需要雪地靴，雪地靴/冰爪可以到北海道再穿。</span></div>
+    </div>
+
+    <div class="callout note" style="margin-top:14px">
+      <span class="ico">🗺️</span>
+      <p>地图为示意图，点位按公开经纬度近似绘制，密集区域放大后编号间距为可读性做了少量微调，不代表精确门牌位置。营业时间、价格、预约规则以店家/官网为准。</p>
+    </div>
+
+    <h3 style="margin:24px 0 10px;font-size:16px">参考来源</h3>
+    <div class="sources">
+      <a href="https://www.japan-travel.cn/destinations/kansai/osaka/" target="_blank" rel="noopener">JNTO · 大阪</a>
+      <a href="https://www.japan-travel.cn/itineraries/the-kansai-trio-kyoto-nara-and-osaka/" target="_blank" rel="noopener">JNTO · 关西三都：京都、奈良与大阪</a>
+      <a href="https://www.japan-travel.cn/destinations/hokkaido/" target="_blank" rel="noopener">JNTO · 北海道</a>
+      <a href="https://www.japan-travel.cn/destinations/hokkaido/hokkaido/noboribetsu-upopoy-and-around/" target="_blank" rel="noopener">JNTO · 登别及周边</a>
+      <a href="https://www.japan-travel.cn/destinations/hokkaido/hokkaido/niseko-and-nearby-ski-resorts/" target="_blank" rel="noopener">JNTO · 新雪谷滑雪场及周边</a>
+      <a href="https://www.japan-travel.cn/guide/january/" target="_blank" rel="noopener">JNTO · 一月的日本</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <h3>大阪 → 北海道 · 2027 冬季家庭旅行候选地图</h3>
+    <p style="font-size:13px;margin:0 0 6px">航班信息由你提供；景点、餐厅、酒店为候选池，价格和营业信息请出发前再确认。</p>
+    <p style="font-size:12px;margin:0">示意地图 · 非精确比例 · 2026-12 更新 · <a href="https://pyguldan.github.io/sweden-aurora-guide/">回到瑞典极光攻略</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+
+  var TYPE_LABEL = { sight:'景点', food:'美食', hotel:'酒店' };
+
+  /* ================= 数据：候选地点 ================= */
+  var PLACES = [
+    /* ---------- 大阪 / 关西 ---------- */
+    { id:'osaka-castle', city:'osaka', type:'sight', name:'大阪城公园 + 天守阁', area:'大阪城', mapArea:'osaka-city', zoomOnly:true, lat:34.6875, lon:135.5259,
+      desc:'大阪代表性地标，天守阁顶层俯瞰城市，公园适合慢走。', tip:'园内平地，天守阁有电梯但馆内仍有台阶；约 2–3 小时，上午去。', price:'免费（天守阁约 ¥1,200）', tags:['地标','历史','父母友好'] },
+    { id:'dotonbori', city:'osaka', type:'sight', name:'道顿堀 + 心斋桥', area:'难波・道顿堀', mapArea:'namba', zoomOnly:true, lat:34.6685, lon:135.5010,
+      desc:'霓虹夜景、美食、药妆和百货，适合晚上逛。', tip:'人多注意脚下；基本平坦；约 1.5–2 小时。', price:'免费', tags:['夜景','美食','购物'] },
+    { id:'kaiyukan', city:'osaka', type:'sight', name:'海游馆', area:'大阪湾・天保山', mapArea:'osaka-city', zoomOnly:true, lat:34.6545, lon:135.4289,
+      desc:'室内水族馆，鲸鲨；冷天或雨天首选。', tip:'全程室内、有电梯；走 2–3 小时；父母友好。', price:'约 ¥2,700', tags:['室内','亲子','父母友好'] },
+    { id:'shinsekai', city:'osaka', type:'sight', name:'新世界 + 通天阁', area:'新世界', mapArea:'namba', zoomOnly:true, lat:34.6525, lon:135.5063,
+      desc:'昭和街景、串炸；通天阁电梯展望。', tip:'街道较旧但平坦；约 1–1.5 小时；可选。', price:'通天阁约 ¥900', tags:['昭和','串炸','地标'] },
+    { id:'abeno', city:'osaka', type:'sight', name:'阿倍野 HARUKAS 300', area:'天王寺', mapArea:'namba', zoomOnly:true, lat:34.6465, lon:135.5134,
+      desc:'室内高空夜景，暖和，适合冬天。', tip:'比梅田蓝天大厦更适合父母；约 1 小时。', price:'约 ¥2,000', tags:['室内','夜景'] },
+    { id:'nara', city:'osaka', type:'sight', name:'奈良公园 + 东大寺 + 春日大社', area:'奈良', mapArea:'nara', zoomOnly:false, lat:34.6880, lon:135.8400,
+      desc:'鹿、大佛、古都；难波坐近铁约 40 分钟。', tip:'基本平地，半天到 1 天；父母友好；鹿会翻塑料袋。', price:'东大寺约 ¥800', tags:['古都','父母友好','一日游'] },
+    { id:'kyoto', city:'osaka', type:'sight', name:'京都 清水寺 + 二年坂/三年坂 + 锦市场', area:'京都', mapArea:'kyoto', zoomOnly:false, lat:34.9949, lon:135.7850,
+      desc:'最经典的京都；大阪出发约 1 小时。', tip:'坡多、人多；建议打车或包车；体力一般可改岚山。', price:'清水寺约 ¥500', tags:['古都','需步行','一日游'] },
+    { id:'umeda-sky', city:'osaka', type:'sight', name:'梅田蓝天大厦 空中庭园', area:'梅田', mapArea:'osaka-city', zoomOnly:true, lat:34.7053, lon:135.4897,
+      desc:'夜景展望台；喜欢城市夜景可去。', tip:'户外风大、冷；怕冷可换室内 HARUKAS 300。', price:'约 ¥1,500', tags:['夜景','户外'] },
+
+    { id:'imai', city:'osaka', type:'food', name:'今井 道頓堀', area:'难波・道顿堀', mapArea:'namba', zoomOnly:true, lat:34.6687, lon:135.5017,
+      desc:'狐狸乌冬、昆布乌冬；1947 年老店。', tip:'有座位、父母友好；周二可能休；约 ¥1,000–2,000。', price:'¥1,000–2,000', tags:['乌冬','老店','父母友好'] },
+    { id:'kagairo', city:'osaka', type:'food', name:'花外楼', area:'道顿堀', mapArea:'namba', zoomOnly:true, lat:34.6683, lon:135.5003,
+      desc:'大阪怀石、河豚、鳗鱼；道顿堀川边。', tip:'午餐套餐较划算；需预约；约 ¥5,000–12,000。', price:'¥5,000–12,000', tags:['怀石','需预约','大餐'] },
+    { id:'chibo', city:'osaka', type:'food', name:'千房 道頓堀ビル店 / ゆかり 曽根崎本店', area:'难波/梅田', mapArea:'namba', zoomOnly:true, lat:34.6689, lon:135.5008,
+      desc:'大阪烧；有座位，适合父母。', tip:'约 ¥1,500–3,000；饭点排队，可错峰。', price:'¥1,500–3,000', tags:['大阪烧','有座位'] },
+    { id:'hokkyokusei', city:'osaka', type:'food', name:'北極星 心斎橋本店', area:'心斋桥', mapArea:'namba', zoomOnly:true, lat:34.6720, lon:135.5010,
+      desc:'蛋包饭；1922 年洋馆。', tip:'约 ¥1,200–2,000；位置在心斋桥，步行可达。', price:'¥1,200–2,000', tags:['洋食','老店'] },
+    { id:'daruma', city:'osaka', type:'food', name:'串カツだるま 新世界本店', area:'新世界', mapArea:'namba', zoomOnly:true, lat:34.6520, lon:135.5060,
+      desc:'大阪串炸；酱汁不能重复蘸。', tip:'排队；约 ¥2,000–3,500；新世界总店氛围最足。', price:'¥2,000–3,500', tags:['串炸','排队'] },
+    { id:'kani-doraku', city:'osaka', type:'food', name:'蟹道乐 道頓堀本店', area:'道顿堀', mapArea:'namba', zoomOnly:true, lat:34.6688, lon:135.5015,
+      desc:'蟹料理；招牌大蟹。', tip:'需预约；约 ¥5,000–10,000；适合父母的大餐。', price:'¥5,000–10,000', tags:['蟹','需预约','大餐'] },
+    { id:'hamato', city:'osaka', type:'food', name:'浜藤 本店', area:'法善寺横丁', mapArea:'namba', zoomOnly:true, lat:34.6675, lon:135.5025,
+      desc:'河豚料理；秋冬季节。', tip:'需预约；约 ¥8,000–15,000；预算高。', price:'¥8,000–15,000', tags:['河豚','需预约','大餐'] },
+    { id:'kuromon', city:'osaka', type:'food', name:'黑门市场（黑门三平/丸善）', area:'难波・日本桥', mapArea:'namba', zoomOnly:true, lat:34.6650, lon:135.5065,
+      desc:'海鲜丼、烤扇贝、水果；棚顶不怕雨。', tip:'午前去，游客多；约 ¥1,500–3,000；备现金。', price:'¥1,500–3,000', tags:['市场','午餐','海鲜'] },
+    { id:'jiyuken', city:'osaka', type:'food', name:'自由軒 難波本店', area:'难波', mapArea:'namba', zoomOnly:true, lat:34.6660, lon:135.5005,
+      desc:'咖喱饭；1910 年老店。', tip:'小店、排队；约 ¥800–1,200；可选。', price:'¥800–1,200', tags:['咖喱','老店','排队'] },
+    { id:'meotozenzai', city:'osaka', type:'food', name:'夫婦善哉', area:'法善寺', mapArea:'namba', zoomOnly:true, lat:34.6673, lon:135.5028,
+      desc:'红豆汤；法善寺横丁的甜品老店。', tip:'小份甜点；约 ¥500–800；适合下午歇脚。', price:'¥500–800', tags:['甜品','老店'] },
+    { id:'goichi', city:'osaka', type:'food', name:'551蓬莱 難波本店', area:'难波', mapArea:'namba', zoomOnly:true, lat:34.6668, lon:135.5002,
+      desc:'猪肉包；大阪名物。', tip:'外带；约 ¥500–1,000；排队快。', price:'¥500–1,000', tags:['小吃','外带'] },
+    { id:'rikuro', city:'osaka', type:'food', name:'りくろーおじさん 難波本店', area:'难波', mapArea:'namba', zoomOnly:true, lat:34.6655, lon:135.5015,
+      desc:'起司蛋糕；现烤。', tip:'排队；约 ¥1,000–2,000；可买回酒店。', price:'¥1,000–2,000', tags:['甜品','排队'] },
+    { id:'shizuka', city:'osaka', type:'food', name:'志津香 公園店', area:'奈良公园', mapArea:'nara', zoomOnly:false, lat:34.6855, lon:135.8380,
+      desc:'釜饭；奈良公园旁。', tip:'排队，建议 11:00 前到；约 ¥1,500–2,500；父母友好。', price:'¥1,500–2,500', tags:['釜饭','排队','父母友好'] },
+    { id:'junsei', city:'osaka', type:'food', name:'南禅寺 順正', area:'京都・南禅寺', mapArea:'kyoto', zoomOnly:false, lat:35.0110, lon:135.7935,
+      desc:'汤豆腐、豆腐怀石；庭园环境。', tip:'需预约；约 ¥4,000–8,000；适合父母。', price:'¥4,000–8,000', tags:['豆腐','需预约','庭园'] },
+
+    { id:'swissotel', city:'osaka', type:'hotel', name:'スイスホテル南海大阪（Swissotel Nankai）', area:'难波', mapArea:'namba', zoomOnly:true, lat:34.6650, lon:135.5005,
+      desc:'难波站直上；南海 Rapi:t 直达关西机场；步行到道顿堀。', tip:'带父母最省力；约 ¥1,500–2,500/间/晚。', price:'¥1,500–2,500/间/晚', tags:['难波站直上','机场直达','父母首选'] },
+    { id:'nikko-osaka', city:'osaka', type:'hotel', name:'ホテル日航大阪', area:'心斋桥', mapArea:'namba', zoomOnly:true, lat:34.6715, lon:135.5010,
+      desc:'心斋桥站直连；购物方便；安静。', tip:'约 ¥1,200–2,000/间/晚。', price:'¥1,200–2,000/间/晚', tags:['心斋桥站直连','购物'] },
+    { id:'centara', city:'osaka', type:'hotel', name:'セントラガ グランド ホテル 大阪', area:'难波・日本桥', mapArea:'namba', zoomOnly:true, lat:34.6655, lon:135.5045,
+      desc:'新酒店；高层；近难波。', tip:'约 ¥1,200–2,000/间/晚；性价比。', price:'¥1,200–2,000/间/晚', tags:['新酒店','高层'] },
+    { id:'marriott-miyako', city:'osaka', type:'hotel', name:'大阪マリオット都ホテル', area:'天王寺', mapArea:'namba', zoomOnly:true, lat:34.6460, lon:135.5130,
+      desc:'阿倍野 Harukas 高层景观；去奈良方便。', tip:'约 ¥1,800–2,800/间/晚；喜欢景观可选。', price:'¥1,800–2,800/间/晚', tags:['高层景观','去奈良方便'] },
+    { id:'imperial-osaka', city:'osaka', type:'hotel', name:'帝国ホテル 大阪', area:'天满桥・河畔', mapArea:'osaka-city', zoomOnly:true, lat:34.6945, lon:135.5180,
+      desc:'老牌、安静、河景；适合父母慢节奏。', tip:'约 ¥1,500–2,500/间/晚。', price:'¥1,500–2,500/间/晚', tags:['老牌','安静','河景'] },
+    { id:'ritz-osaka', city:'osaka', type:'hotel', name:'ザ・リッツ・カールトン大阪', area:'梅田', mapArea:'osaka-city', zoomOnly:true, lat:34.6988, lon:135.4935,
+      desc:'高端服务；梅田。', tip:'约 ¥4,000+/间/晚；预算充足。', price:'¥4,000+/间/晚', tags:['高端','梅田'] },
+
+    /* ---------- 北海道 ---------- */
+    { id:'jigokudani', city:'hokkaido', type:'sight', name:'登别地狱谷', area:'登别', mapArea:'noboribetsu', zoomOnly:true, lat:42.4920, lon:141.1470,
+      desc:'蒸汽 + 雪景，登别最出片。', tip:'木栈道 30–40 分钟；结冰穿冰爪；免费。', price:'免费', tags:['雪景','蒸汽','需步行'] },
+    { id:'noboribetsu-street', city:'hokkaido', type:'sight', name:'登别温泉街（阎魔堂/泉源公园/足汤）', area:'登别', mapArea:'noboribetsu', zoomOnly:true, lat:42.4935, lon:141.1500,
+      desc:'晚上散步、泡脚，温泉街氛围。', tip:'平坦；30–60 分钟；浴衣 + 外套。', price:'免费', tags:['温泉街','父母友好'] },
+    { id:'date-jidai', city:'hokkaido', type:'sight', name:'登别伊达时代村', area:'登别', mapArea:'noboribetsu', zoomOnly:true, lat:42.4760, lon:141.1370,
+      desc:'江户街景、忍者/花魁表演，室内多。', tip:'约 2 小时；下雪天备选；门票约 ¥2,900。', price:'约 ¥2,900', tags:['室内','文化'] },
+    { id:'nixe', city:'hokkaido', type:'sight', name:'登别 NIXE 海洋公园', area:'登别', mapArea:'noboribetsu', zoomOnly:true, lat:42.4660, lon:141.1880,
+      desc:'室内水族馆 + 企鹅；冷天备选。', tip:'约 1.5–2 小时；适合父母/亲子。', price:'约 ¥3,000', tags:['室内','企鹅'] },
+    { id:'usuzan', city:'hokkaido', type:'sight', name:'有珠山缆车', area:'洞爷湖', mapArea:'toyako', zoomOnly:true, lat:42.5350, lon:140.8580,
+      desc:'活火山口、洞爷湖全景。', tip:'缆车看天气；山顶风大；约 1.5 小时。', price:'约 ¥1,800', tags:['火山','缆车','拍照'] },
+    { id:'toyako-walk', city:'hokkaido', type:'sight', name:'洞爷湖湖畔足汤', area:'洞爷湖', mapArea:'toyako', zoomOnly:true, lat:42.5660, lon:140.8550,
+      desc:'湖边散步、泡脚，节奏慢。', tip:'平坦；免费；约 45 分钟。', price:'免费', tags:['湖畔','足汤','父母友好'] },
+    { id:'rusutsu-ski', city:'hokkaido', type:'sight', name:'留寿都滑雪 / 雪上活动', area:'留寿都', mapArea:'toyako', zoomOnly:true, lat:42.7370, lon:140.8750,
+      desc:'初学者滑雪课、雪地摩托、雪鞋、雪橇。', tip:'度假村内，不用挪窝；滑雪课约 2 小时。', price:'滑雪课约 ¥8,000–13,000', tags:['滑雪','雪上活动'] },
+    { id:'rusutsu-onsen', city:'hokkaido', type:'sight', name:'留寿都温泉 / 泳池', area:'留寿都', mapArea:'toyako', zoomOnly:true, lat:42.7360, lon:140.8770,
+      desc:'不滑雪的人在酒店泡汤、游泳。', tip:'室内；父母休息；半天。', price:'酒店内', tags:['温泉','室内'] },
+    { id:'niseko', city:'hokkaido', type:'sight', name:'二世古比罗夫半日', area:'二世古', mapArea:'toyako', zoomOnly:true, lat:42.8580, lon:140.7040,
+      desc:'羊蹄山、咖啡、小镇氛围。', tip:'车程 30–40 分钟；不滑雪也值得；可选。', price:'交通约 ¥2,000–4,000', tags:['羊蹄山','咖啡','可选'] },
+    { id:'ningle', city:'hokkaido', type:'sight', name:'富良野精灵露台', area:'富良野', mapArea:'furano', zoomOnly:true, lat:43.3300, lon:142.3600,
+      desc:'雪中小木屋，16:30 左右点灯。', tip:'户外 1.5 小时；路面滑；蓝调时刻拍照。', price:'免费', tags:['点灯','拍照','父母友好'] },
+    { id:'furano-ski', city:'hokkaido', type:'sight', name:'富良野滑雪场', area:'富良野', mapArea:'furano', zoomOnly:true, lat:43.3350, lon:142.3650,
+      desc:'初学者课/自由滑，雪道宽。', tip:'半天；约 2 小时课程；冷天注意保暖。', price:'约 ¥6,000–12,000', tags:['滑雪'] },
+    { id:'biei', city:'hokkaido', type:'sight', name:'美瑛青池 + 白须瀑布 + 圣诞树之木', area:'美瑛', mapArea:'furano', zoomOnly:true, lat:43.4930, lon:142.4660,
+      desc:'包车 6 小时，雪原、蓝池、瀑布。', tip:'很冷，父母可在车上等；青池点灯需另约夜间 tour。', price:'包车约 ¥4,000–6,000/人', tags:['拍照','包车','户外'] },
+    { id:'asahiyama', city:'hokkaido', type:'sight', name:'旭山动物园', area:'旭川', mapArea:'furano', zoomOnly:true, lat:43.7680, lon:142.4800,
+      desc:'企鹅散步 11:00/14:30，北极熊、海豹。', tip:'旭川站坐巴士约 40 分钟；2–3 小时；看当天公告。', price:'约 ¥1,000', tags:['企鹅','父母友好'] },
+    { id:'hokkaido-jingu', city:'hokkaido', type:'sight', name:'北海道神宫', area:'札幌', mapArea:'sapporo', zoomOnly:true, lat:43.0550, lon:141.3080,
+      desc:'雪中参道、初诣氛围。', tip:'平坦；约 1 小时；父母友好。', price:'免费', tags:['神社','父母友好'] },
+    { id:'shiroi-koibito', city:'hokkaido', type:'sight', name:'白色恋人公园', area:'札幌', mapArea:'sapporo', zoomOnly:true, lat:43.0890, lon:141.2720,
+      desc:'巧克力工厂、下午茶，室内为主。', tip:'约 1.5 小时；冷天备选。', price:'约 ¥800', tags:['室内','巧克力'] },
+    { id:'moiwa', city:'hokkaido', type:'sight', name:'藻岩山夜景', area:'札幌', mapArea:'sapporo', zoomOnly:true, lat:43.0300, lon:141.3200,
+      desc:'缆车看札幌夜景，日落约 16:30。', tip:'山顶冷、风大；缆车可能停运；约 1.5 小时。', price:'约 ¥2,100', tags:['夜景','缆车'] },
+    { id:'otaru-canal', city:'hokkaido', type:'sight', name:'小樽运河 + 堺町通', area:'小樽', mapArea:'otaru', zoomOnly:true, lat:43.1980, lon:140.9950,
+      desc:'运河雪景、玻璃店、音乐盒堂、甜点。', tip:'平坦；2–3 小时；上午人少；拍照好看。', price:'免费', tags:['雪景','拍照','父母友好'] },
+    { id:'tenguyama', city:'hokkaido', type:'sight', name:'小樽天狗山缆车', area:'小樽', mapArea:'otaru', zoomOnly:true, lat:43.1690, lon:140.9750,
+      desc:'小樽高点雪景/夜景。', tip:'风大停运；约 1 小时；可选。', price:'约 ¥1,800', tags:['夜景','缆车','可选'] },
+    { id:'jozankei', city:'hokkaido', type:'sight', name:'定山溪温泉（日归或住 1 晚）', area:'定山溪', mapArea:'jozankei', zoomOnly:true, lat:42.9650, lon:141.1570,
+      desc:'札幌 1 小时，雪中露天风吕。', tip:'适合父母；可日归；住 1 晚会增加转场。', price:'日归约 ¥1,000–2,000', tags:['温泉','日归','父母友好'] },
+    { id:'shikotsu', city:'hokkaido', type:'sight', name:'支笏湖冰涛祭', area:'支笏湖', mapArea:'jozankei', zoomOnly:true, lat:42.7620, lon:141.3450,
+      desc:'1 月下旬–2 月中旬；新千岁 40 分钟。', tip:'夜景/冰雕；日期未定；适合抵达或返程日。', price:'约 ¥1,000–2,000', tags:['冰雕','加购'] },
+    { id:'sounkyo', city:'hokkaido', type:'sight', name:'层云峡冰瀑祭', area:'层云峡', mapArea:'sounkyo', zoomOnly:true, lat:43.7250, lon:142.9650,
+      desc:'旭川 1.5 小时；1 月下旬–3 月中旬。', tip:'需加 1 晚；默认不选，避免太赶。', price:'约 ¥1,000', tags:['冰瀑','加购','远'] },
+
+    { id:'kani-goten', city:'hokkaido', type:'food', name:'蟹御殿', area:'登别', mapArea:'noboribetsu', zoomOnly:true, lat:42.4930, lon:141.1490,
+      desc:'蟹料理、海鲜；登别温泉。', tip:'适合父母；建议预约；约 ¥5,000–10,000。', price:'¥5,000–10,000', tags:['蟹','预约'] },
+    { id:'aji-no-daio', city:'hokkaido', type:'food', name:'味の大王', area:'登别', mapArea:'noboribetsu', zoomOnly:true, lat:42.4938, lon:141.1505,
+      desc:'拉面、成吉思汗；温泉街简单一餐。', tip:'约 ¥1,000–2,000。', price:'¥1,000–2,000', tags:['拉面'] },
+    { id:'boyotei', city:'hokkaido', type:'food', name:'望羊蹄', area:'洞爷湖', mapArea:'toyako', zoomOnly:true, lat:42.5650, lon:140.8580,
+      desc:'汉堡排、咖喱、湖景；1946 年老店。', tip:'周四可能休；约 ¥1,500–3,000；父母友好。', price:'¥1,500–3,000', tags:['汉堡排','湖景','老店'] },
+    { id:'no-no-kaze', city:'hokkaido', type:'food', name:'乃之风 自助', area:'洞爷湖', mapArea:'toyako', zoomOnly:true, lat:42.5640, lon:140.8570,
+      desc:'蟹、牛排、和洋自助；酒店内。', tip:'约 ¥5,000–8,000；不用出门。', price:'¥5,000–8,000', tags:['自助','蟹'] },
+    { id:'oktoberfest', city:'hokkaido', type:'food', name:'留寿都 自助 / 居酒屋', area:'留寿都', mapArea:'toyako', zoomOnly:true, lat:42.7370, lon:140.8760,
+      desc:'蟹、成吉思汗、居酒屋；度假村内。', tip:'约 ¥4,000–8,000；不用出门。', price:'¥4,000–8,000', tags:['自助','居酒屋'] },
+    { id:'kumagera', city:'hokkaido', type:'food', name:'くまげら', area:'富良野', mapArea:'furano', zoomOnly:true, lat:43.3420, lon:142.3830,
+      desc:'和牛丼、もつ鍋；富良野市区。', tip:'建议预约；约 ¥2,000–5,000。', price:'¥2,000–5,000', tags:['和牛','预约'] },
+    { id:'yuiga', city:'hokkaido', type:'food', name:'唯我独尊', area:'富良野', mapArea:'furano', zoomOnly:true, lat:43.3440, lon:142.3850,
+      desc:'咖喱、蛋包饭；老店。', tip:'排队；约 ¥1,500–2,500。', price:'¥1,500–2,500', tags:['咖喱','排队'] },
+    { id:'delice', city:'hokkaido', type:'food', name:'フラノデリス', area:'富良野', mapArea:'furano', zoomOnly:true, lat:43.3300, lon:142.3750,
+      desc:'布丁、起司蛋糕、咖啡。', tip:'下午茶；可外带；约 ¥1,000–2,000。', price:'¥1,000–2,000', tags:['甜品','下午茶'] },
+    { id:'cheese-shop', city:'hokkaido', type:'food', name:'芝士工房 / 葡萄酒厂', area:'富良野', mapArea:'furano', zoomOnly:true, lat:43.3450, lon:142.3830,
+      desc:'试吃、冰淇淋、葡萄酒；室内。', tip:'约 ¥1,000–2,000；适合父母。', price:'¥1,000–2,000', tags:['试吃','室内'] },
+    { id:'baikoken', city:'hokkaido', type:'food', name:'梅光軒 本店', area:'旭川', mapArea:'furano', zoomOnly:true, lat:43.7700, lon:142.3650,
+      desc:'酱油拉面；旭川站附近。', tip:'约 ¥1,000–1,500；父母友好。', price:'¥1,000–1,500', tags:['拉面','老店'] },
+    { id:'daikokuya', city:'hokkaido', type:'food', name:'大黒屋', area:'旭川', mapArea:'furano', zoomOnly:true, lat:43.7690, lon:142.3630,
+      desc:'成吉思汗；旭川名店。', tip:'排队；约 ¥3,000–5,000。', price:'¥3,000–5,000', tags:['成吉思汗','排队'] },
+    { id:'sumire', city:'hokkaido', type:'food', name:'すみれ 札幌本店', area:'札幌', mapArea:'sapporo', zoomOnly:true, lat:43.0550, lon:141.3530,
+      desc:'味噌拉面；札幌代表。', tip:'排队；约 ¥1,000–1,500。', price:'¥1,000–1,500', tags:['味噌拉面','排队'] },
+    { id:'beer-garden', city:'hokkaido', type:'food', name:'札幌啤酒园 開拓使館', area:'札幌', mapArea:'sapporo', zoomOnly:true, lat:43.0710, lon:141.3690,
+      desc:'成吉思汗 + 啤酒；大店。', tip:'适合父母；建议预约；约 ¥4,000–6,000。', price:'¥4,000–6,000', tags:['成吉思汗','啤酒','大店'] },
+    { id:'kani-honke', city:'hokkaido', type:'food', name:'蟹本家 札幌駅前本店', area:'札幌', mapArea:'sapporo', zoomOnly:true, lat:43.0650, lon:141.3510,
+      desc:'蟹料理；大店。', tip:'需预约；约 ¥5,000–10,000。', price:'¥5,000–10,000', tags:['蟹','预约'] },
+    { id:'hanamaru', city:'hokkaido', type:'food', name:'根室花まる JRタワー店 / トリトン', area:'札幌', mapArea:'sapporo', zoomOnly:true, lat:43.0680, lon:141.3510,
+      desc:'回转寿司；排队。', tip:'约 ¥3,000–5,000；错峰去。', price:'¥3,000–5,000', tags:['回转寿司','排队'] },
+    { id:'jokko-food', city:'hokkaido', type:'food', name:'场外市场 北のグルメ亭', area:'札幌', mapArea:'sapporo', zoomOnly:true, lat:43.0690, lon:141.3320,
+      desc:'海鲜丼、烤扇贝；早餐/午餐。', tip:'约 ¥2,000–4,000；父母友好。', price:'¥2,000–4,000', tags:['海鲜丼','市场'] },
+    { id:'nijo-food', city:'hokkaido', type:'food', name:'二条市场 大磯', area:'札幌', mapArea:'sapporo', zoomOnly:true, lat:43.0590, lon:141.3570,
+      desc:'海鲜丼；近大通。', tip:'约 ¥2,000–4,000；午餐。', price:'¥2,000–4,000', tags:['海鲜丼','市场'] },
+    { id:'garaku', city:'hokkaido', type:'food', name:'GARAKU / 奥芝商店', area:'札幌', mapArea:'sapporo', zoomOnly:true, lat:43.0555, lon:141.3520,
+      desc:'汤咖喱；可调辣度。', tip:'排队；约 ¥1,500–2,500。', price:'¥1,500–2,500', tags:['汤咖喱','排队'] },
+    { id:'masazushi', city:'hokkaido', type:'food', name:'政寿司 本店', area:'小樽', mapArea:'otaru', zoomOnly:true, lat:43.1970, lon:140.9970,
+      desc:'寿司；小樽老店。', tip:'需预约；约 ¥5,000–10,000；父母友好。', price:'¥5,000–10,000', tags:['寿司','预约'] },
+    { id:'letao', city:'hokkaido', type:'food', name:'LeTAO 本店', area:'小樽', mapArea:'otaru', zoomOnly:true, lat:43.1960, lon:140.9970,
+      desc:'起司蛋糕、咖啡；下午茶。', tip:'排队；约 ¥1,000–2,000。', price:'¥1,000–2,000', tags:['甜品','下午茶'] },
+    { id:'otaru-beer', city:'hokkaido', type:'food', name:'小樽ビール 小樽倉庫No.1', area:'小樽', mapArea:'otaru', zoomOnly:true, lat:43.1990, lon:140.9960,
+      desc:'啤酒、香肠；仓库改造。', tip:'约 ¥3,000–5,000。', price:'¥3,000–5,000', tags:['啤酒','仓库'] },
+
+    { id:'takimoto', city:'hokkaido', type:'hotel', name:'第一滝本館', area:'登别', mapArea:'noboribetsu', zoomOnly:true, lat:42.4930, lon:141.1480,
+      desc:'7 种温泉、大浴场；离地狱谷近。', tip:'含两餐约 ¥25,000–35,000/人/晚；第一次来最稳。', price:'¥25,000–35,000/人/晚', tags:['7种温泉','含两餐','父母首选'] },
+    { id:'takinoya', city:'hokkaido', type:'hotel', name:'滝乃家', area:'登别', mapArea:'noboribetsu', zoomOnly:true, lat:42.4925, lon:141.1490,
+      desc:'传统温泉旅馆、私汤、会席、安静。', tip:'约 ¥50,000–80,000/人/晚；体验型。', price:'¥50,000–80,000/人/晚', tags:['高端','私汤','会席'] },
+    { id:'noguchi', city:'hokkaido', type:'hotel', name:'望楼 NOGUCHI 登別', area:'登别', mapArea:'noboribetsu', zoomOnly:true, lat:42.4940, lon:141.1510,
+      desc:'现代和风、高端。', tip:'约 ¥45,000–70,000/人/晚。', price:'¥45,000–70,000/人/晚', tags:['高端','现代和风'] },
+    { id:'nonokaze-hotel', city:'hokkaido', type:'hotel', name:'乃之风（酒店）', area:'洞爷湖', mapArea:'toyako', zoomOnly:true, lat:42.5640, lon:140.8570,
+      desc:'湖景露天风吕、自助。', tip:'约 ¥20,000–30,000/人/晚。', price:'¥20,000–30,000/人/晚', tags:['湖景','露天风吕'] },
+    { id:'manseikaku', city:'hokkaido', type:'hotel', name:'洞爷湖 万世閣', area:'洞爷湖', mapArea:'toyako', zoomOnly:true, lat:42.5650, lon:140.8560,
+      desc:'大型温泉酒店、湖景。', tip:'约 ¥15,000–25,000/人/晚。', price:'¥15,000–25,000/人/晚', tags:['大型温泉','湖景'] },
+    { id:'westin', city:'hokkaido', type:'hotel', name:'Westin Rusutsu', area:'留寿都', mapArea:'toyako', zoomOnly:true, lat:42.7350, lon:140.8740,
+      desc:'高端度假、房间大、温泉。', tip:'约 ¥40,000–60,000/人/晚。', price:'¥40,000–60,000/人/晚', tags:['高端','温泉'] },
+    { id:'rusutsu-resort', city:'hokkaido', type:'hotel', name:'Rusutsu Resort Hotel', area:'留寿都', mapArea:'toyako', zoomOnly:true, lat:42.7370, lon:140.8760,
+      desc:'滑雪、温泉、雪上活动一体。', tip:'约 ¥20,000–30,000/人/晚；家庭友好。', price:'¥20,000–30,000/人/晚', tags:['滑雪','家庭'] },
+    { id:'new-prince', city:'hokkaido', type:'hotel', name:'新富良野王子酒店', area:'富良野', mapArea:'furano', zoomOnly:true, lat:43.3300, lon:142.3600,
+      desc:'滑进滑出、温泉、精灵露台旁。', tip:'约 ¥20,000–30,000/人/晚。', price:'¥20,000–30,000/人/晚', tags:['滑进滑出','精灵露台'] },
+    { id:'natulux', city:'hokkaido', type:'hotel', name:'富良野 Natulux', area:'富良野', mapArea:'furano', zoomOnly:true, lat:43.3420, lon:142.3830,
+      desc:'富良野站附近商务酒店。', tip:'约 ¥8,000–12,000/人/晚；性价比。', price:'¥8,000–12,000/人/晚', tags:['市区','性价比'] },
+    { id:'jr-tower', city:'hokkaido', type:'hotel', name:'JRタワーホテル日航札幌', area:'札幌', mapArea:'sapporo', zoomOnly:true, lat:43.0680, lon:141.3510,
+      desc:'札幌站直上、高层、交通最省力。', tip:'约 ¥12,000–20,000/人/晚；父母首选。', price:'¥12,000–20,000/人/晚', tags:['站直上','高层','父母首选'] },
+    { id:'mitsui', city:'hokkaido', type:'hotel', name:'三井ガーデンホテル札幌', area:'札幌', mapArea:'sapporo', zoomOnly:true, lat:43.0670, lon:141.3540,
+      desc:'札幌站步行、性价比。', tip:'约 ¥8,000–15,000/人/晚。', price:'¥8,000–15,000/人/晚', tags:['站前','性价比'] },
+    { id:'suizan', city:'hokkaido', type:'hotel', name:'第一寶亭留 翠山亭', area:'定山溪', mapArea:'jozankei', zoomOnly:true, lat:42.9650, lon:141.1570,
+      desc:'雪中露天风吕；高端。', tip:'约 ¥35,000–60,000/人/晚。', price:'¥35,000–60,000/人/晚', tags:['雪中露天','高端'] },
+    { id:'suika', city:'hokkaido', type:'hotel', name:'鶴雅 水の謌', area:'支笏湖', mapArea:'jozankei', zoomOnly:true, lat:42.7620, lon:141.3450,
+      desc:'湖景设计旅馆；新千岁 40 分钟。', tip:'约 ¥35,000–60,000/人/晚。', price:'¥35,000–60,000/人/晚', tags:['湖景','设计旅馆'] }
+  ];
+
+  // 编号：大阪 1..28，北海道 1..55
+  (function(){
+    var n = { osaka:0, hokkaido:0 };
+    PLACES.forEach(function(p){ p.num = ++n[p.city]; });
+  })();
+
+  /* ================= 地图配置 ================= */
+  var MAPS = {
+    osaka: {
+      svg:'map-osaka', title:'大阪・关西示意地图',
+      W:820, H:820, pad:36,
+      lonMin:135.05, lonMax:135.92, latMin:34.37, latMax:35.06,
+      land:[
+        [135.05,35.06],[135.65,35.06],[135.93,35.05],[135.93,34.55],
+        [135.84,34.51],[135.70,34.46],[135.56,34.42],[135.47,34.40],
+        [135.44,34.45],[135.45,34.53],[135.44,34.60],[135.43,34.65],
+        [135.39,34.67],[135.34,34.665],[135.28,34.67],[135.22,34.67],
+        [135.16,34.69],[135.09,34.72],[135.05,34.82]
+      ],
+      islands:[
+        [[135.232,34.445],[135.256,34.445],[135.258,34.426],[135.234,34.424]],
+        [[135.216,34.637],[135.232,34.637],[135.233,34.625],[135.217,34.625]]
+      ],
+      labels:[
+        {text:'大阪湾', lon:135.30, lat:34.52, cls:'sea'},
+        {text:'大阪府', lon:135.60, lat:34.82, cls:'pref'},
+        {text:'京都府', lon:135.62, lat:35.005, cls:'pref'},
+        {text:'奈良县', lon:135.84, lat:34.60, cls:'pref'},
+        {text:'兵库县', lon:135.13, lat:34.86, cls:'pref'},
+        {text:'关西机场', lon:135.244, lat:34.405, cls:'place'},
+        {text:'神户机场', lon:135.224, lat:34.605, cls:'place'},
+        {text:'神户', lon:135.195, lat:34.725, cls:'place'},
+        {text:'京都', lon:135.835, lat:35.02, cls:'place'},
+        {text:'奈良', lon:135.88, lat:34.73, cls:'place'}
+      ],
+      transports:[
+        {name:'关西机场 KIX', lon:135.2441, lat:34.4347, icon:'✈'},
+        {name:'神户机场 UKB', lon:135.2239, lat:34.6328, icon:'✈'},
+        {name:'神户三宫（转 Port Liner）', lon:135.195, lat:34.695, icon:'→'}
+      ],
+      areas:{
+        'osaka-city':{label:'大阪市区', bounds:{lonMin:135.40,lonMax:135.56,latMin:34.635,latMax:34.73}, cluster:[34.705,135.48], labelPos:'top'},
+        namba:{label:'难波・道顿堀', bounds:{lonMin:135.495,lonMax:135.512,latMin:34.642,latMax:34.675}, cluster:[34.665,135.501], labelPos:'bottom'},
+        kyoto:{label:'京都', bounds:{lonMin:135.735,lonMax:135.815,latMin:34.965,latMax:35.025}},
+        nara:{label:'奈良', bounds:{lonMin:135.805,lonMax:135.875,latMin:34.655,latMax:34.715}}
+      },
+      clusterAreas:['osaka-city','namba']
+    },
+    hokkaido: {
+      svg:'map-hokkaido', title:'北海道示意地图',
+      W:880, H:840, pad:34,
+      lonMin:140.52, lonMax:143.08, latMin:42.24, latMax:43.98,
+      land:[
+        [140.52,43.35],[140.60,43.50],[140.78,43.58],[140.98,43.66],
+        [141.18,43.76],[141.42,43.90],[141.68,43.96],[141.92,43.91],
+        [142.18,43.86],[142.42,43.79],[142.68,43.73],[142.93,43.66],
+        [143.08,43.55],[143.08,43.20],[142.92,43.05],[142.76,42.86],
+        [142.62,42.62],[142.46,42.40],[142.18,42.26],[141.92,42.28],
+        [141.72,42.40],[141.52,42.54],[141.32,42.49],[141.12,42.42],
+        [140.92,42.50],[140.74,42.60],[140.60,42.76],[140.52,42.95]
+      ],
+      lakes:[
+        {lon:140.85, lat:42.57, rx:9, ry:6},
+        {lon:141.345, lat:42.762, rx:8, ry:5}
+      ],
+      labels:[
+        {text:'日本海', lon:140.64, lat:43.28, cls:'sea'},
+        {text:'太平洋', lon:142.30, lat:42.40, cls:'sea'},
+        {text:'洞爷湖', lon:140.85, lat:42.625, cls:'lake'},
+        {text:'支笏湖', lon:141.345, lat:42.71, cls:'lake'},
+        {text:'羊蹄山', lon:140.74, lat:42.89, cls:'place'},
+        {text:'新千岁 CTS', lon:141.692, lat:42.80, cls:'place'}
+      ],
+      transports:[
+        {name:'新千岁机场 CTS', lon:141.692, lat:42.775, icon:'✈'}
+      ],
+      areas:{
+        sapporo:{label:'札幌', bounds:{lonMin:141.24,lonMax:141.40,latMin:43.01,latMax:43.11}, cluster:[43.065,141.36], labelPos:'top'},
+        otaru:{label:'小樽', bounds:{lonMin:140.95,lonMax:141.03,latMin:43.15,latMax:43.23}, cluster:[43.19,140.995], labelPos:'top'},
+        jozankei:{label:'定山溪・支笏湖', bounds:{lonMin:141.12,lonMax:141.38,latMin:42.73,latMax:42.99}, cluster:[42.86,141.25], labelPos:'bottom'},
+        noboribetsu:{label:'登别', bounds:{lonMin:141.12,lonMax:141.21,latMin:42.45,latMax:42.52}, cluster:[42.49,141.16], labelPos:'right'},
+        toyako:{label:'洞爷湖・留寿都', bounds:{lonMin:140.66,lonMax:140.90,latMin:42.50,latMax:42.88}, cluster:[42.63,140.86], labelPos:'bottom'},
+        furano:{label:'富良野・美瑛・旭川', bounds:{lonMin:142.30,lonMax:142.52,latMin:43.29,latMax:43.80}, cluster:[43.48,142.42], labelPos:'top'},
+        sounkyo:{label:'层云峡', bounds:{lonMin:142.93,lonMax:143.02,latMin:43.69,latMax:43.77}, cluster:[43.725,142.965], labelPos:'left'}
+      },
+      clusterAreas:['sapporo','otaru','jozankei','noboribetsu','toyako','furano','sounkyo']
+    }
+  };
+
+  var state = { filter:'all', zoom:{ osaka:'full', hokkaido:'full' }, selected:null };
+
+  function $(sel, root){ return (root || document).querySelector(sel); }
+  function $$(sel, root){ return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function proj(m, lon, lat){
+    var x = m.pad + (lon - m.lonMin) / (m.lonMax - m.lonMin) * (m.W - 2*m.pad);
+    var y = m.pad + (m.latMax - lat) / (m.latMax - m.latMin) * (m.H - 2*m.pad);
+    return [x, y];
+  }
+  function landPath(m, coords){
+    return 'M' + coords.map(function(c){
+      var p = proj(m, c[0], c[1]);
+      return p[0].toFixed(1) + ',' + p[1].toFixed(1);
+    }).join('L') + 'Z';
+  }
+  function zoomRect(m, b){
+    var p1 = proj(m, b.lonMin, b.latMax);
+    var p2 = proj(m, b.lonMax, b.latMin);
+    var w = p2[0] - p1[0], h = p2[1] - p1[1];
+    var target = m.W / m.H;
+    if(w / h < target) w = h * target; else h = w / target;
+    var cx = (p1[0] + p2[0]) / 2, cy = (p1[1] + p2[1]) / 2;
+    var x = cx - w / 2, y = cy - h / 2;
+    x = Math.max(0, Math.min(m.W - w, x));
+    y = Math.max(0, Math.min(m.H - h, y));
+    return { x:x, y:y, w:w, h:h };
+  }
+
+  function buildMap(key){
+    var m = MAPS[key];
+    var svg = document.getElementById(m.svg);
+    var html = '';
+    html += '<defs><pattern id="grid-' + key + '" width="2" height="2" patternUnits="userSpaceOnUse">' +
+      '<path d="M2 0H0V2" fill="none" stroke="#cfe3ef" stroke-width="0.06"/></pattern></defs>';
+    html += '<rect class="water" x="0" y="0" width="' + m.W + '" height="' + m.H + '"/>';
+    html += '<path class="land" d="' + landPath(m, m.land) + '"/>';
+    (m.islands || []).forEach(function(c){ html += '<path class="land island" d="' + landPath(m, c) + '"/>'; });
+    (m.lakes || []).forEach(function(l){
+      var p = proj(m, l.lon, l.lat);
+      html += '<ellipse class="lake" cx="' + p[0].toFixed(1) + '" cy="' + p[1].toFixed(1) + '" rx="' + l.rx + '" ry="' + l.ry + '"/>';
+    });
+    html += '<rect class="zoom-grid" x="0" y="0" width="' + m.W + '" height="' + m.H + '" fill="url(#grid-' + key + ')"/>';
+    (m.labels || []).forEach(function(l){
+      var p = proj(m, l.lon, l.lat);
+      html += '<text class="geo-label ' + (l.cls || '') + '" x="' + p[0].toFixed(1) + '" y="' + p[1].toFixed(1) + '">' + l.text + '</text>';
+    });
+    html += '<g class="clusters" id="' + key + '-clusters"></g><g class="pins" id="' + key + '-pins"></g>';
+    svg.innerHTML = html;
+
+    var cg = document.getElementById(key + '-clusters');
+    (m.clusterAreas || []).forEach(function(areaKey){
+      var area = m.areas[areaKey];
+      var pos = proj(m, area.cluster[1], area.cluster[0]);
+      var tx = 'middle', ty = -30, lx = 0;
+      if(area.labelPos === 'bottom'){ ty = 40; }
+      if(area.labelPos === 'right'){ tx = 'start'; lx = 28; ty = 5; }
+      if(area.labelPos === 'left'){ tx = 'end'; lx = -28; ty = 5; }
+      cg.insertAdjacentHTML('beforeend',
+        '<g class="cluster" data-map="' + key + '" data-area="' + areaKey + '" data-x="' + pos[0].toFixed(1) + '" data-y="' + pos[1].toFixed(1) + '" tabindex="0" role="button">' +
+          '<title>' + area.label + '：点击放大</title>' +
+          '<circle class="cluster-halo" r="27"/><circle class="cluster-dot" r="21"/>' +
+          '<text class="cluster-count" text-anchor="middle" dy="5">0</text>' +
+          '<text class="cluster-name" x="' + lx + '" y="' + ty + '" text-anchor="' + tx + '">' + area.label + '</text>' +
+        '</g>');
+    });
+
+    var pg = document.getElementById(key + '-pins');
+    PLACES.filter(function(p){ return p.city === key; }).forEach(function(p){
+      var pos = proj(m, p.lon, p.lat);
+      pg.insertAdjacentHTML('beforeend',
+        '<g class="pin pin-' + p.type + '" data-map="' + key + '" data-place="' + p.id + '" data-type="' + p.type + '" data-area="' + p.mapArea + '" data-zoomonly="' + (p.zoomOnly ? 1 : 0) + '" data-x="' + pos[0].toFixed(1) + '" data-y="' + pos[1].toFixed(1) + '" tabindex="0" role="button" aria-label="' + p.num + ' ' + p.name + '">' +
+          '<title>' + p.num + ' · ' + p.name + '</title>' +
+          '<circle class="pin-halo" r="14"/><circle class="pin-dot" r="10.5"/><text class="pin-num" text-anchor="middle" dy="4">' + p.num + '</text>' +
+        '</g>');
+    });
+    (m.transports || []).forEach(function(t){
+      var pos = proj(m, t.lon, t.lat);
+      pg.insertAdjacentHTML('beforeend',
+        '<g class="pin pin-transport" data-map="' + key + '" data-transport="1" data-type="transport" data-x="' + pos[0].toFixed(1) + '" data-y="' + pos[1].toFixed(1) + '" tabindex="0" role="button">' +
+          '<title>' + t.name + '</title>' +
+          '<circle class="pin-halo" r="14"/><circle class="pin-dot" r="10.5"/><text class="pin-icon" text-anchor="middle" dy="4">' + t.icon + '</text>' +
+        '</g>');
+    });
+  }
+
+  function updateMap(key){
+    var m = MAPS[key];
+    var svg = document.getElementById(m.svg);
+    var zoomKey = state.zoom[key];
+    var rect = zoomKey === 'full' ? { x:0, y:0, w:m.W, h:m.H } : zoomRect(m, m.areas[zoomKey].bounds);
+    svg.setAttribute('viewBox', rect.x.toFixed(1) + ' ' + rect.y.toFixed(1) + ' ' + rect.w.toFixed(1) + ' ' + rect.h.toFixed(1));
+    svg.classList.toggle('is-zoomed', zoomKey !== 'full');
+
+    var w = svg.getBoundingClientRect().width || 760;
+    var screenScale = w / rect.w;              // 1 map unit -> screen px
+    var pinScale = 11 / (10.5 * screenScale);  // keep pin radius ~11px on screen
+    var clusterScale = 22 / (21 * screenScale);
+
+    var pins = $$('.pin', svg);
+    var visible = [];
+    pins.forEach(function(pin){
+      var isTransport = pin.getAttribute('data-transport') === '1';
+      var typeOK = isTransport || state.filter === 'all' || pin.getAttribute('data-type') === state.filter;
+      var zoomOK = isTransport || (zoomKey === 'full' ? pin.getAttribute('data-zoomonly') !== '1' : pin.getAttribute('data-area') === zoomKey);
+      var show = typeOK && zoomOK;
+      pin.style.display = show ? '' : 'none';
+      var bx = parseFloat(pin.getAttribute('data-x')), by = parseFloat(pin.getAttribute('data-y'));
+      pin.setAttribute('transform', 'translate(' + bx + ',' + by + ') scale(' + pinScale.toFixed(3) + ')');
+      if(show && !isTransport){
+        visible.push({ pin:pin, bx:bx, by:by, sx:(bx - rect.x) * screenScale, sy:(by - rect.y) * screenScale });
+      }
+    });
+
+    // 放大后，密集区域的编号做少量“避让”，保证可读；位置仍在该区域附近
+    if(visible.length > 1){
+      var sw = w, sh = w * m.H / m.W, minDist = 28, pad = 16;
+      visible.forEach(function(v){
+        v.sx = Math.max(pad, Math.min(sw - pad, v.sx));
+        v.sy = Math.max(pad, Math.min(sh - pad, v.sy));
+      });
+      for(var it = 0; it < 160; it++){
+        var moved = false;
+        for(var i = 0; i < visible.length; i++){
+          for(var j = i + 1; j < visible.length; j++){
+            var a = visible[i], b = visible[j];
+            var dx = b.sx - a.sx, dy = b.sy - a.sy;
+            var d = Math.sqrt(dx*dx + dy*dy);
+            if(d < minDist){
+              moved = true;
+              if(d < 0.001){
+                var ang = (i * 2.399 + j * 1.618) % (Math.PI * 2);
+                dx = Math.cos(ang) * 0.01; dy = Math.sin(ang) * 0.01; d = 0.01;
+              }
+              var push = (minDist - d) / 2, ux = dx / d, uy = dy / d;
+              a.sx -= ux * push; a.sy -= uy * push;
+              b.sx += ux * push; b.sy += uy * push;
+            }
+          }
+        }
+        visible.forEach(function(v){
+          v.sx = Math.max(pad, Math.min(sw - pad, v.sx));
+          v.sy = Math.max(pad, Math.min(sh - pad, v.sy));
+        });
+        if(!moved) break;
+      }
+      visible.forEach(function(v){
+        var mx = rect.x + v.sx / screenScale;
+        var my = rect.y + v.sy / screenScale;
+        v.pin.setAttribute('transform', 'translate(' + mx.toFixed(2) + ',' + my.toFixed(2) + ') scale(' + pinScale.toFixed(3) + ')');
+      });
+    }
+
+    $$('.cluster', svg).forEach(function(cl){
+      var areaKey = cl.getAttribute('data-area');
+      var count = PLACES.filter(function(p){
+        return p.city === key && p.mapArea === areaKey && (state.filter === 'all' || p.type === state.filter);
+      }).length;
+      $('.cluster-count', cl).textContent = count;
+      cl.style.display = (zoomKey === 'full' && count > 0) ? '' : 'none';
+      cl.setAttribute('transform', 'translate(' + cl.getAttribute('data-x') + ',' + cl.getAttribute('data-y') + ') scale(' + clusterScale.toFixed(3) + ')');
+    });
+
+    $$('#zoom-' + key + ' .zoom-btn').forEach(function(b){
+      b.classList.toggle('active', b.getAttribute('data-zoom') === zoomKey);
+    });
+    var titleEl = document.getElementById(key + '-map-title');
+    if(titleEl) titleEl.textContent = m.title + (zoomKey === 'full' ? '' : ' · ' + m.areas[zoomKey].label);
+  }
+
+  function zoomMap(key, zoomKey){
+    if(zoomKey !== 'full' && !MAPS[key].areas[zoomKey]) return;
+    state.zoom[key] = zoomKey;
+    updateMap(key);
+    if(zoomKey !== 'full'){
+      var area = MAPS[key].areas[zoomKey];
+      var count = PLACES.filter(function(p){ return p.city === key && p.mapArea === zoomKey; }).length;
+      var detail = document.getElementById('detail-' + key);
+      detail.innerHTML = '<div class="detail-top"><span class="type-pill">' + area.label + '</span><span class="detail-area">' + count + ' 个候选</span></div>' +
+        '<h4>' + area.label + '</h4>' +
+        '<p>已放大到这一区。编号为保证可读性做了少量分散排布，仍在该区域附近；点击编号查看详情，或点下方清单的「在地图上看」。</p>';
+    }
+  }
+
+  function showDetail(p){
+    var detail = document.getElementById('detail-' + p.city);
+    if(!detail) return;
+    detail.innerHTML =
+      '<div class="detail-top"><span class="num-badge type-' + p.type + '">' + p.num + '</span>' +
+      '<span class="type-pill type-' + p.type + '">' + TYPE_LABEL[p.type] + '</span>' +
+      '<span class="detail-area">' + p.area + '</span></div>' +
+      '<h4>' + p.name + '</h4>' +
+      '<p>' + p.desc + '</p>' +
+      '<div class="detail-tip">💡 ' + p.tip + '</div>' +
+      '<div class="detail-price">参考：' + p.price + '</div>' +
+      '<div class="detail-tags">' + p.tags.map(function(t){ return '<span>' + t + '</span>'; }).join('') + '</div>';
+  }
+
+  function selectPlace(id){
+    var p = PLACES.filter(function(x){ return x.id === id; })[0];
+    if(!p) return;
+    state.selected = id;
+    $$('.pin.active, .place-card.active').forEach(function(el){ el.classList.remove('active'); });
+    $$('[data-place="' + id + '"]').forEach(function(el){ el.classList.add('active'); });
+    showDetail(p);
+  }
+
+  function focusPlace(p){
+    var m = MAPS[p.city];
+    var areaKey = m.areas[p.mapArea] ? p.mapArea : 'full';
+    if(state.zoom[p.city] !== areaKey) zoomMap(p.city, areaKey);
+    selectPlace(p.id);
+  }
+
+  function renderCards(){
+    var grids = {
+      osaka: { sight:'grid-osaka-sight', food:'grid-osaka-food', hotel:'grid-osaka-hotel' },
+      hokkaido: { sight:'grid-hokkaido-sight', food:'grid-hokkaido-food', hotel:'grid-hokkaido-hotel' }
+    };
+    PLACES.forEach(function(p){
+      var grid = document.getElementById(grids[p.city][p.type]);
+      if(!grid) return;
+      grid.insertAdjacentHTML('beforeend',
+        '<article class="place-card type-' + p.type + '" data-place="' + p.id + '" data-type="' + p.type + '">' +
+          '<div class="pc-top"><span class="num-badge type-' + p.type + '">' + p.num + '</span>' +
+          '<span class="type-pill type-' + p.type + '">' + TYPE_LABEL[p.type] + '</span>' +
+          '<span class="pc-area">' + p.area + '</span></div>' +
+          '<h4>' + p.name + '</h4>' +
+          '<p class="pc-desc">' + p.desc + '</p>' +
+          '<div class="pc-tip">' + p.tip + '</div>' +
+          '<div class="pc-bottom"><span class="pc-price">' + p.price + '</span>' +
+          '<button class="map-link" data-map-link="' + p.id + '">在地图上看 →</button></div>' +
+          '<div class="pc-tags">' + p.tags.map(function(t){ return '<span>' + t + '</span>'; }).join('') + '</div>' +
+        '</article>');
+    });
+  }
+
+  function updateCounts(){
+    var counts = { all:PLACES.length, sight:0, food:0, hotel:0 };
+    PLACES.forEach(function(p){ counts[p.type]++; });
+    $('#cnt-all').textContent = counts.all;
+    $('#cnt-sight').textContent = counts.sight;
+    $('#cnt-food').textContent = counts.food;
+    $('#cnt-hotel').textContent = counts.hotel;
+  }
+
+  function applyFilter(f){
+    state.filter = f;
+    $$('.filter-btn').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-filter') === f); });
+    $$('.place-card').forEach(function(card){
+      card.hidden = !(f === 'all' || card.getAttribute('data-type') === f);
+    });
+    $$('.list-group').forEach(function(group){
+      var any = group.querySelector('.place-card:not([hidden])');
+      group.hidden = !any;
+    });
+    updateMap('osaka');
+    updateMap('hokkaido');
+  }
+
+  /* ================= 事件 ================= */
+  document.addEventListener('click', function(e){
+    var zoomBtn = e.target.closest('.zoom-btn');
+    if(zoomBtn){ zoomMap(zoomBtn.getAttribute('data-map'), zoomBtn.getAttribute('data-zoom')); return; }
+
+    var cluster = e.target.closest('.cluster');
+    if(cluster){ zoomMap(cluster.getAttribute('data-map'), cluster.getAttribute('data-area')); return; }
+
+    var pin = e.target.closest('.pin[data-place]');
+    if(pin){ selectPlace(pin.getAttribute('data-place')); return; }
+
+    var mapLink = e.target.closest('[data-map-link]');
+    if(mapLink){
+      var p1 = PLACES.filter(function(x){ return x.id === mapLink.getAttribute('data-map-link'); })[0];
+      if(p1){
+        var card = document.getElementById('map-card-' + p1.city);
+        if(card) card.scrollIntoView({ behavior:'smooth', block:'start' });
+        setTimeout(function(){ focusPlace(p1); }, 320);
+      }
+      return;
+    }
+
+    var card = e.target.closest('.place-card');
+    if(card){
+      var p2 = PLACES.filter(function(x){ return x.id === card.getAttribute('data-place'); })[0];
+      if(p2) focusPlace(p2);
+      return;
+    }
+
+    var filterBtn = e.target.closest('.filter-btn');
+    if(filterBtn){ applyFilter(filterBtn.getAttribute('data-filter')); return; }
+  });
+
+  document.addEventListener('keydown', function(e){
+    if(e.key !== 'Enter' && e.key !== ' ') return;
+    var pin = e.target.closest && e.target.closest('.pin[data-place]');
+    if(pin){ e.preventDefault(); selectPlace(pin.getAttribute('data-place')); return; }
+    var cluster = e.target.closest && e.target.closest('.cluster');
+    if(cluster){ e.preventDefault(); zoomMap(cluster.getAttribute('data-map'), cluster.getAttribute('data-area')); return; }
+  });
+
+  var resizeTimer = null;
+  window.addEventListener('resize', function(){
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function(){
+      updateMap('osaka'); updateMap('hokkaido');
+    }, 120);
+  });
+
+  /* ================= 初始化 ================= */
+  buildMap('osaka');
+  buildMap('hokkaido');
+  renderCards();
+  updateCounts();
+  applyFilter('all');
+})();
+</script>
+</body>
+</html>
